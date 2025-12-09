@@ -26,8 +26,13 @@ const playpenSansArabic = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "منصة عزيز التاريخ",
+  title: "منصة الدكتور",
   description: "منصة تعليمية متكاملة",
+  icons: {
+    icon: '/logo.png',
+    shortcut: '/logo.png',
+    apple: '/logo.png',
+  },
 };
 
 export default function RootLayout({
